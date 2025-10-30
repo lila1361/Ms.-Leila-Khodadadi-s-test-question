@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>آزمون تستی لیلا خدادادی</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; background-color: #f2f2f2; text-align: center; padding: 20px; }
+        .container { max-width: 700px; margin: auto; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2);}
+        h1 { color: #333; }
+        button { padding: 10px 20px; font-size: 16px; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+        .question { text-align: right; margin-top: 20px; }
+        .options { text-align: right; margin-top: 10px; }
+        .options label { display: block; margin-bottom: 5px; }
+        #result { font-weight: bold; color: #006600; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="startPage">
+    <h1>سلام لیلا خدادادی!</h1>
+    <p>لطفاً نام و نام خانوادگی خود را وارد کنید:</p>
+    <input type="text" id="userName" placeholder="نام و نام خانوادگی">
+    <br>
+    <button id="startBtn">شروع آزمون</button>
+</div>
+
+<div class="container" id="quizPage" style="display:none;">
+    <h1>آزمون تستی</h1>
+    <div id="questionContainer"></div>
+    <button id="nextBtn">سوال بعد</button>
+</div>
+
+<div class="container" id="resultPage" style="display:none;">
+    <h1>نتیجه آزمون</h1>
+    <p id="result"></p>
+</div>
+
+<script>
+const questions = [
+    {q:"1- چند بسته صدتایی می‌شود هز
